@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WANIA MD 🔥 — Neon Toolkit (Preview)</title>
+  <style>
+    :root{
+      --bg:#0b0f1a;       /* deep navy */
+      --panel:#0f1526;    /* card */
+      --text:#e6f1ff;     /* soft white */
+      --muted:#8aa2c0;    /* muted */
+      --neon:#00e5ff;     /* cyan */
+      --neon2:#ff3df5;    /* magenta */
+      --neon3:#05ff87;    /* green */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,system-ui,Arial,sans-serif; color:var(--text);
+      background: radial-gradient(1200px 600px at 80% -10%, rgba(0,229,255,0.12), transparent),
+                  radial-gradient(900px 500px at -10% 110%, rgba(255,61,245,0.10), transparent),
+                  var(--bg);
+    }
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{
+      display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px
+    }
+    .title{display:flex;align-items:center;gap:10px}
+    .logo{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--neon),var(--neon2));
+      box-shadow:0 0 18px rgba(0,229,255,.55),0 0 22px rgba(255,61,245,.35);}
+    .logo svg{width:22px;height:22px;fill:#000}
+    h1{margin:0;font-size:22px;letter-spacing:.5px}
+    .badge{font-size:12px;color:#001018;background:var(--neon);padding:6px 10px;border-radius:999px;font-weight:800;box-shadow:0 0 12px rgba(0,229,255,.8)}
+    .banner{background:linear-gradient(135deg,rgba(0,229,255,.08),rgba(255,61,245,.08));border:1px solid rgba(0,229,255,.25);
+      padding:12px;border-radius:14px;color:var(--muted);margin:10px 0 18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+    .card{background:var(--panel);border:1px solid rgba(138,162,192,.2);border-radius:16px;padding:14px
+      ;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .group{font-size:13px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+    .btns{display:flex;flex-wrap:wrap;gap:10px}
+    a.btn{
+      --glow: var(--neon);
+      display:inline-block;text-decoration:none;color:var(--text);font-weight:700;
+      padding:10px 12px;border-radius:12px;border:1px solid rgba(0,229,255,.35);
+      background:linear-gradient(135deg,rgba(0,229,255,.12),rgba(0,0,0,.0));
+      box-shadow:0 0 10px rgba(0,229,255,.35), inset 0 0 12px rgba(0,229,255,.08);
+      transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+    }
+    a.btn:hover{transform:translateY(-2px);box-shadow:0 0 20px rgba(0,229,255,.55), inset 0 0 16px rgba(0,229,255,.15)}
+    /* Alternate neon hues for variety */
+    .btn.mag{--glow:var(--neon2);border-color:rgba(255,61,245,.38);background:linear-gradient(135deg,rgba(255,61,245,.12),rgba(0,0,0,0));box-shadow:0 0 10px rgba(255,61,245,.35), inset 0 0 12px rgba(255,61,245,.08)}
+    .btn.grn{--glow:var(--neon3);border-color:rgba(5,255,135,.38);background:linear-gradient(135deg,rgba(5,255,135,.12),rgba(0,0,0,0));box-shadow:0 0 10px rgba(5,255,135,.35), inset 0 0 12px rgba(5,255,135,.08)}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <div class="logo" aria-hidden="true">
+          <!-- Simple swift mark -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 3L9 10l4 2-4 9 10-11-5-2 7-5z"/></svg>
+        </div>
+        <h1>WANIA MD 🔥 — Neon Toolkit <span class="badge">PREVIEW</span></h1>
+      </div>
+    </header>
+
+    <div class="banner">
+      This is a <strong>safe preview</strong> UI. Buttons below open <em>placeholder</em> destinations in a new tab. Replace URLs with your own allowed links.
+    </div>
+
+    <section class="grid">
+      <!-- Instagram -->
+      <div class="card">
+        <div class="group">📸 Instagram</div>
+        <div class="btns">
+          <a class="btn" href="https://example.com/instagram" target="_blank" rel="noopener">Open</a>
+        </div>
+      </div>
+
+      <!-- WhatsApp (3) -->
+      <div class="card">
+        <div class="group">💬 WhatsApp — Options</div>
+        <div class="btns">
+          <a class="btn mag" href="https://example.com/whatsapp/one" target="_blank" rel="noopener">Option 1</a>
+          <a class="btn grn" href="https://example.com/whatsapp/two" target="_blank" rel="noopener">Option 2</a>
+          <a class="btn" href="https://example.com/whatsapp/data" target="_blank" rel="noopener">Data Check</a>
+        </div>
+      </div>
+
+      <!-- Games (3) -->
+      <div class="card">
+        <div class="group">🎮 Games — Options</div>
+        <div class="btns">
+          <a class="btn" href="https://example.com/games/modded" target="_blank" rel="noopener">Modded Games</a>
+          <a class="btn mag" href="https://example.com/games/pc" target="_blank" rel="noopener">PC Games</a>
+          <a class="btn grn" href="https://example.com/games/pubg-pack" target="_blank" rel="noopener">PUBG Pack</a>
+        </div>
+      </div>
+
+      <!-- Messaging apps -->
+      <div class="card">
+        <div class="group">📨 Messaging</div>
+        <div class="btns">
+          <a class="btn" href="https://example.com/telegram" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn mag" href="https://example.com/viber" target="_blank" rel="noopener">Viber</a>
+          <a class="btn grn" href="https://example.com/wechat" target="_blank" rel="noopener">WeChat</a>
+        </div>
+      </div>
+
+      <!-- IMEI / Prank -->
+      <div class="card">
+        <div class="group">📱 Utilities</div>
+        <div class="btns">
+          <a class="btn" href="https://example.com/imei" target="_blank" rel="noopener">IMEI Tracker</a>
+          <a class="btn mag" href="https://example.com/prank" target="_blank" rel="noopener">Prank Page</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="yr"></span> WANIA MD — Preview interface. Replace links responsibly.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    /*
+      🔧 How to customize (safe):
+      - Replace each https://example.com/... with your allowed destination URLs.
+      - Keep rel="noopener" and target="_blank" for safety and UX.
+      - You can duplicate a .card block to add more categories.
+    */
+  </script>
+</body>
+</html>
